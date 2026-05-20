@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables / secrets
+.env
+
+# uv settings
+.uv/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+.DS_Store
